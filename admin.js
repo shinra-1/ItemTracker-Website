@@ -96,5 +96,5 @@ const showError=(title,msg)=>{$('#app').innerHTML=`<div class="amain"><div class
   return showError('Cannot reach the ItemTrack server','Make sure npm start is running and open http://localhost:3000/admin (not Live Server).')}
  if(me.role!=='Admin')return location.replace('/');           // signed in, but not an Admin
  try{await refresh();render()}
- catch(e){showError('Could not load admin data',e.message+'. Check that MySQL is running and that the npm start terminal shows no red errors, then reload.')}
+ catch(e){showError('Could not load admin data',e.message+'. Check that PostgreSQL is available and that the npm start terminal shows no red errors, then reload.')}
 })();
