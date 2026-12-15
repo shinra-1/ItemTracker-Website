@@ -83,3 +83,56 @@ body.login-bg .tabs .on{color:#6d28d9}
 body.app-bg header{background:rgba(255,255,255,.93)!important;backdrop-filter:blur(10px);border-bottom:3px solid #d946ef}
 .page{background:rgba(247,249,252,.96);border-radius:24px;padding:26px;box-shadow:0 20px 60px rgba(10,4,32,.4);min-height:60vh}
 @media(max-width:640px){.page{padding:16px;border-radius:18px}}
+
+:root{--accent:#5b4bdb;--accent-soft:#eef2ff}
+body.login-bg .auth{width:min(100%,500px);max-width:none;min-height:100vh;min-height:100svh;margin:0 auto;padding:clamp(18px,5vh,44px) 18px;display:grid;place-items:center}
+body.login-bg .acard{width:100%;border:1px solid rgba(255,255,255,.7);border-radius:24px;background:#fff;box-shadow:0 24px 72px rgba(10,4,32,.38)}
+body.login-bg .ahead{position:relative;padding:30px 32px 27px;background:linear-gradient(135deg,#171041 0%,#312e81 56%,#4f46e5 100%);border:0}
+body.login-bg .ahead:after{content:"";position:absolute;left:32px;right:32px;bottom:0;height:1px;background:rgba(255,255,255,.22)}
+body.login-bg .ahead b{font-size:27px;letter-spacing:-.035em}
+body.login-bg .ahead p{margin-top:7px;color:#d9ddf7;font-size:13px;line-height:1.55}
+body.login-bg .abody{padding:28px 32px 32px}
+body.login-bg .tabs{gap:6px;padding:5px;margin-bottom:22px;background:#f1f2f8;border:1px solid #e8eaf2;border-radius:13px}
+body.login-bg .tabs button{min-height:44px;border:1px solid transparent;border-radius:9px;transition:background .16s,color .16s,box-shadow .16s}
+body.login-bg .tabs button:hover:not(.on){color:#3730a3;background:rgba(255,255,255,.55)}
+body.login-bg .tabs .on{color:#4338ca;border-color:#fff;box-shadow:0 2px 8px rgba(25,24,71,.1)}
+body.login-bg #app label{margin:15px 0 7px;color:#29334a;font-size:13px}
+body.login-bg #app input:not([type=file]),body.login-bg #app select,body.login-bg #app textarea{min-height:46px;border-color:#dbe0eb;border-radius:11px;background:#fbfcff;transition:border-color .16s,box-shadow .16s,background .16s}
+body.login-bg #app input:focus,body.login-bg #app select:focus,body.login-bg #app textarea:focus{border-color:var(--accent);background:#fff;box-shadow:0 0 0 4px rgba(91,75,219,.13)}
+body.login-bg .abody .btn{min-height:48px;margin-top:12px;border-radius:12px;background:linear-gradient(100deg,#5145cd,#7c3aed);box-shadow:0 8px 18px rgba(91,75,219,.22);transition:transform .16s,box-shadow .16s,filter .16s}
+body.login-bg .abody .btn:hover{filter:brightness(1.06);transform:translateY(-1px);box-shadow:0 11px 22px rgba(91,75,219,.28)}
+body.login-bg .msg{border:1px solid #fecaca;border-radius:11px}
+body.app-bg header{box-shadow:0 4px 18px rgba(22,33,66,.05)}
+body.app-bg #app h1{font-size:clamp(24px,3vw,30px);line-height:1.18;letter-spacing:-.035em}
+body.app-bg .page{border:1px solid rgba(226,232,240,.9);background:rgba(255,255,255,.98);box-shadow:0 18px 50px rgba(10,4,32,.25)}
+body.app-bg .stats{gap:12px;margin:24px 0 30px}
+body.app-bg .stat{border:1px solid #e5eaf2;border-top:3px solid var(--accent);border-radius:16px;background:linear-gradient(180deg,#fff,#fbfcff);padding:18px}
+body.app-bg .stat span{color:#64748b;font-size:11px;letter-spacing:.07em}
+body.app-bg .stat b{margin-top:8px;color:#202345;font-size:32px;line-height:1.1}
+body.app-bg .card{min-height:150px;border-color:#e5eaf2;border-radius:17px;box-shadow:0 4px 16px rgba(22,33,66,.04);transition:transform .18s,border-color .18s,box-shadow .18s}
+body.app-bg .card:hover,body.app-bg .card:focus-visible{transform:translateY(-3px);border-color:#c7c4f4;box-shadow:0 12px 26px rgba(43,38,104,.12)}
+body.app-bg .card p{margin-top:4px;line-height:1.5}
+body.app-bg .panel,body.app-bg .filters{border-color:#e5eaf2;box-shadow:0 4px 16px rgba(22,33,66,.04)}
+body.app-bg .btn{min-height:40px;border-radius:11px;transition:transform .16s,box-shadow .16s,background .16s}
+body.app-bg .btn:hover{transform:translateY(-1px);box-shadow:0 6px 15px rgba(22,33,66,.12)}
+body.app-bg .btn:active{transform:translateY(0)}
+body.app-bg #app label{color:#334155}
+body.app-bg #app input:focus,body.app-bg #app select:focus,body.app-bg #app textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(91,75,219,.14)}
+body.app-bg .empty{border-color:#cbd5e1;background:rgba(255,255,255,.82)}
+#toast{box-shadow:0 12px 32px rgba(10,4,32,.25)}
+@media(max-width:640px){
+ body.login-bg .auth{padding:16px;place-items:start center}
+ body.login-bg .acard{border-radius:20px}
+ body.login-bg .ahead{padding:24px 22px 22px}
+ body.login-bg .ahead:after{left:22px;right:22px}
+ body.login-bg .abody{padding:22px}
+ body.app-bg .page{padding:16px;border-radius:18px}
+ body.app-bg .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ body.app-bg .stat{padding:14px}
+ body.app-bg .stat b{font-size:26px}
+ body.app-bg .grid{grid-template-columns:1fr}
+ body.app-bg .bar{align-items:flex-start}
+ body.login-bg,body.app-bg{background-attachment:scroll}
+}
+@media(max-height:620px){body.login-bg .auth{place-items:start center}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
