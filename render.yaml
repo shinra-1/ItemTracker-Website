@@ -12,9 +12,7 @@ services:
       - key: SESSION_SECRET
         generateValue: true
       - key: DATABASE_URL
-        fromDatabase:
-          name: itemtrack-db
-          property: connectionString
+        sync: false
 
 databases:
   - name: itemtrack-db
