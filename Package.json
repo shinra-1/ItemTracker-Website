@@ -1,0 +1,12 @@
+{
+  "name": "itemtrack-server",
+  "version": "3.0.0",
+  "private": true,
+  "scripts": { "start": "node server.js", "make-admin": "node make-admin.js" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "mysql2": "^3.11.0"
+  }
+}

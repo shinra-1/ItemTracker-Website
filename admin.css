@@ -1,0 +1,18 @@
+/* Admin portal extras (the base design comes from log_phase.css) */
+.atop{background:linear-gradient(120deg,#140a58,#0a0420);color:#fff;border-bottom:3px solid #d946ef;position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 20px;height:60px}
+.atop b{font-size:18px}.atop small{display:block;color:#c5b8ff;font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+.atop .who{font-size:13px;color:#e4dcff;display:flex;align-items:center;gap:12px}
+.amain{max-width:1200px;margin:24px auto;padding:0 16px 40px}
+.atabs{display:flex;gap:4px;overflow-x:auto;margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid #e5eaf2}
+.atabs button{background:none;border:0;padding:9px 14px;border-radius:10px;font-weight:600;color:#475569;cursor:pointer;white-space:nowrap}
+.atabs button:hover{background:#eef0fb}
+.atabs .on{background:linear-gradient(90deg,#c026d3,#6d28d9);color:#fff}
+.dot{background:#d946ef;color:#fff;border-radius:99px;font-size:11px;padding:1px 7px;margin-left:6px}
+.atabs .on .dot{background:#fff;color:#6d28d9}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #e5eaf2;vertical-align:middle}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#64748b}
+.thumb{width:44px;height:44px;border-radius:8px;object-fit:cover}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.lnk{background:none;border:0;color:#6d28d9;font-weight:700;cursor:pointer;padding:0}

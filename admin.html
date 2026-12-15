@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ItemTrack Admin – Andres Bonifacio College</title>
+<link rel="stylesheet" href="/log_phase.css">
+<link rel="stylesheet" href="/admin-assets/admin.css">
+</head>
+<body class="app-bg">
+<div id="app">
+  <div class="amain"><div class="page">
+    <h1>ItemTrack Admin</h1>
+    <p class="sub">Loading…</p>
+    <p class="mut" style="margin-top:10px">If this message does not go away, you are not on the ItemTrack server.
+    Close this tab, make sure <b>npm start</b> is running, and open <b>http://localhost:3000/admin</b>
+    (not Live Server, and not the file itself).</p>
+  </div></div>
+</div>
+<div id="toast" role="status"></div>
+<script src="/admin-assets/admin.js"
+  onerror="document.getElementById('app').innerHTML='<div class=&quot;amain&quot;><div class=&quot;page&quot;><h1>Admin script could not load</h1><p class=&quot;sub&quot;>Open http://localhost:3000/admin while signed in as an Admin, with npm start running.</p></div></div>'"></script>
+</body>
+</html>
