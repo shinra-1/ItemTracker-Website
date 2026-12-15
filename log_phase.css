@@ -136,3 +136,14 @@ body.app-bg .empty{border-color:#cbd5e1;background:rgba(255,255,255,.82)}
 }
 @media(max-height:620px){body.login-bg .auth{place-items:start center}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
+@media(max-height:620px){
+ body.login-bg .auth{padding:12px 18px;place-items:start center}
+ body.login-bg .ahead{padding:16px 26px 15px}
+ body.login-bg .ahead:after{left:26px;right:26px}
+ body.login-bg .abody{padding:16px 24px 18px}
+ body.login-bg .tabs{margin-bottom:12px}
+ body.login-bg .tabs button{min-height:36px;padding:6px}
+ body.login-bg #app label{margin:8px 0 4px}
+ body.login-bg #app input:not([type=file]),body.login-bg #app select,body.login-bg #app textarea{min-height:40px;padding-top:8px;padding-bottom:8px}
+ body.login-bg .abody .btn{min-height:42px;margin-top:8px}
+}
